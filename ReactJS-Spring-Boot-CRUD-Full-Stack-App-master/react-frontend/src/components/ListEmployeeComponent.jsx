@@ -50,7 +50,7 @@ class ListEmployeeComponent extends Component {
                                 <tr>
                                     <th> Employee First Name</th>
                                     <th> Employee Last Name</th>
-                                    <th> Employee Email Id</th>
+                                    <th> Employee Email Id-of user</th>
                                     <th> Actions</th>
                                 </tr>
                             </thead>
